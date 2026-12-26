@@ -1,0 +1,40 @@
+{
+    "source": "https://www.boc.cn/sourcedb/whpjSearch/index.html",
+    "retrieved_on": "2026-12-26",
+    "scope": "Daily samples only, not the complete intraday archive",
+    "unit": "CNY per 100 foreign currency units",
+    "timezone": "Asia/Shanghai",
+    "method": "Official historical date and currency form; verified exact currency and publication date after each normal slider verification; selected the newest publication visible on the first results page. Repeated identical rows are represented once; weekend dates carry the bank's separately published timestamps, not an inferred carry-forward.",
+    "records": [
+        {
+            "path": "docs/BOC_CURRENCY_PRICE/HKD/20240113.json",
+            "currency": "HKD",
+            "date": "2024-01-13",
+            "publish_time_local": "10:30:00"
+        },
+        {
+            "path": "docs/BOC_CURRENCY_PRICE/HKD/20240114.json",
+            "currency": "HKD",
+            "date": "2024-01-14",
+            "publish_time_local": "10:30:00"
+        },
+        {
+            "path": "docs/BOC_CURRENCY_PRICE/HKD/20240115.json",
+            "currency": "HKD",
+            "date": "2024-01-15",
+            "publish_time_local": "23:58:51"
+        },
+        {
+            "path": "docs/BOC_CURRENCY_PRICE/HKD/20240116.json",
+            "currency": "HKD",
+            "date": "2024-01-16",
+            "publish_time_local": "23:54:46"
+        },
+        {
+            "path": "docs/BOC_CURRENCY_PRICE/HKD/20240117.json",
+            "currency": "HKD",
+            "date": "2024-01-17",
+            "publish_time_local": "23:55:29"
+        }
+    ]
+}
