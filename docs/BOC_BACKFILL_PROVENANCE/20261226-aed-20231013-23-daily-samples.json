@@ -1,0 +1,58 @@
+{
+    "source": "https://www.boc.cn/sourcedb/whpjSearch/index.html",
+    "retrieved_on": "2026-12-26",
+    "scope": "Daily samples only, not the complete intraday archive",
+    "unit": "CNY per 100 foreign currency units",
+    "timezone": "Asia/Shanghai",
+    "method": "Official historical date and currency form; verified exact currency and publication date after each normal slider verification; selected the newest publication visible on the first results page.",
+    "records": [
+        {
+            "path": "docs/BOC_CURRENCY_PRICE/AED/20231013.json",
+            "currency": "AED",
+            "date": "2023-10-13",
+            "publish_time_local": "23:55:55"
+        },
+        {
+            "path": "docs/BOC_CURRENCY_PRICE/AED/20231014.json",
+            "currency": "AED",
+            "date": "2023-10-14",
+            "publish_time_local": "10:30:00"
+        },
+        {
+            "path": "docs/BOC_CURRENCY_PRICE/AED/20231017.json",
+            "currency": "AED",
+            "date": "2023-10-17",
+            "publish_time_local": "23:50:52"
+        },
+        {
+            "path": "docs/BOC_CURRENCY_PRICE/AED/20231018.json",
+            "currency": "AED",
+            "date": "2023-10-18",
+            "publish_time_local": "23:58:36"
+        },
+        {
+            "path": "docs/BOC_CURRENCY_PRICE/AED/20231019.json",
+            "currency": "AED",
+            "date": "2023-10-19",
+            "publish_time_local": "23:52:56"
+        },
+        {
+            "path": "docs/BOC_CURRENCY_PRICE/AED/20231020.json",
+            "currency": "AED",
+            "date": "2023-10-20",
+            "publish_time_local": "23:59:51"
+        },
+        {
+            "path": "docs/BOC_CURRENCY_PRICE/AED/20231021.json",
+            "currency": "AED",
+            "date": "2023-10-21",
+            "publish_time_local": "10:30:00"
+        },
+        {
+            "path": "docs/BOC_CURRENCY_PRICE/AED/20231023.json",
+            "currency": "AED",
+            "date": "2023-10-23",
+            "publish_time_local": "23:56:59"
+        }
+    ]
+}
