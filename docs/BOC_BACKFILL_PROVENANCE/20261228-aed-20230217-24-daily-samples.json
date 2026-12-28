@@ -1,0 +1,41 @@
+{
+    "source": "https://www.boc.cn/sourcedb/whpjSearch/index.html",
+    "retrieved_on": "2026-12-28",
+    "scope": "Daily samples only, not the complete intraday archive",
+    "unit": "CNY per 100 foreign currency units",
+    "timezone": "Asia/Shanghai",
+    "method": "Official historical date and currency form; verified exact currency and publication date after each normal slider verification; selected the newest publication visible on the first results page.",
+    "records": [
+        {
+            "path": "docs/BOC_CURRENCY_PRICE/AED/20230217.json",
+            "currency": "AED",
+            "date": "2023-02-17",
+            "publish_time_local": "23:47:47"
+        },
+        {
+            "path": "docs/BOC_CURRENCY_PRICE/AED/20230220.json",
+            "currency": "AED",
+            "date": "2023-02-20",
+            "publish_time_local": "23:58:59"
+        },
+        {
+            "path": "docs/BOC_CURRENCY_PRICE/AED/20230222.json",
+            "currency": "AED",
+            "date": "2023-02-22",
+            "publish_time_local": "23:27:22"
+        },
+        {
+            "path": "docs/BOC_CURRENCY_PRICE/AED/20230223.json",
+            "currency": "AED",
+            "date": "2023-02-23",
+            "publish_time_local": "23:32:59"
+        },
+        {
+            "path": "docs/BOC_CURRENCY_PRICE/AED/20230224.json",
+            "currency": "AED",
+            "date": "2023-02-24",
+            "publish_time_local": "23:52:47"
+        }
+    ],
+    "field_note": "Official spot buying and selling columns were blank; stored as null, consistent with the existing dataset."
+}
