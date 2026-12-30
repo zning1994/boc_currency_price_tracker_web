@@ -1,0 +1,47 @@
+{
+    "source": "https://www.boc.cn/sourcedb/whpjSearch/",
+    "retrieved_on": "2026-12-30",
+    "scope": "Daily samples only, not the complete intraday archive",
+    "unit": "CNY per 100 foreign currency units",
+    "timezone": "Asia/Shanghai",
+    "method": "Official historical date and currency form; verified exact currency and publication date after each normal slider verification; selected the newest publication visible on the first results page.",
+    "records": [
+        {
+            "path": "docs/BOC_CURRENCY_PRICE/AED/20230710.json",
+            "currency": "AED",
+            "date": "2023-07-10",
+            "publish_time_local": "23:51:54"
+        },
+        {
+            "path": "docs/BOC_CURRENCY_PRICE/AED/20230711.json",
+            "currency": "AED",
+            "date": "2023-07-11",
+            "publish_time_local": "23:33:41"
+        },
+        {
+            "path": "docs/BOC_CURRENCY_PRICE/AED/20230712.json",
+            "currency": "AED",
+            "date": "2023-07-12",
+            "publish_time_local": "23:52:47"
+        },
+        {
+            "path": "docs/BOC_CURRENCY_PRICE/AED/20230713.json",
+            "currency": "AED",
+            "date": "2023-07-13",
+            "publish_time_local": "23:53:29"
+        },
+        {
+            "path": "docs/BOC_CURRENCY_PRICE/AED/20230717.json",
+            "currency": "AED",
+            "date": "2023-07-17",
+            "publish_time_local": "23:39:07"
+        },
+        {
+            "path": "docs/BOC_CURRENCY_PRICE/AED/20230718.json",
+            "currency": "AED",
+            "date": "2023-07-18",
+            "publish_time_local": "23:59:42"
+        }
+    ],
+    "field_note": "Official spot buying and selling columns were blank on July 10, 11, 12, 13 and 17; stored as null. July 18 spot buying and selling values were present and retained."
+}
