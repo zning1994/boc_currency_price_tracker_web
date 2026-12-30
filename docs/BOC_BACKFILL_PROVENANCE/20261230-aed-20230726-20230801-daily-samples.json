@@ -1,0 +1,47 @@
+{
+    "source": "https://www.boc.cn/sourcedb/whpjSearch/",
+    "retrieved_on": "2026-12-30",
+    "scope": "Daily samples only, not the complete intraday archive",
+    "unit": "CNY per 100 foreign currency units",
+    "timezone": "Asia/Shanghai",
+    "method": "Official historical date and currency form; verified exact currency and publication date after each normal slider verification; selected the newest publication visible on the first results page.",
+    "records": [
+        {
+            "path": "docs/BOC_CURRENCY_PRICE/AED/20230726.json",
+            "currency": "AED",
+            "date": "2023-07-26",
+            "publish_time_local": "23:57:41"
+        },
+        {
+            "path": "docs/BOC_CURRENCY_PRICE/AED/20230727.json",
+            "currency": "AED",
+            "date": "2023-07-27",
+            "publish_time_local": "23:43:17"
+        },
+        {
+            "path": "docs/BOC_CURRENCY_PRICE/AED/20230728.json",
+            "currency": "AED",
+            "date": "2023-07-28",
+            "publish_time_local": "23:49:28"
+        },
+        {
+            "path": "docs/BOC_CURRENCY_PRICE/AED/20230729.json",
+            "currency": "AED",
+            "date": "2023-07-29",
+            "publish_time_local": "10:30:00"
+        },
+        {
+            "path": "docs/BOC_CURRENCY_PRICE/AED/20230731.json",
+            "currency": "AED",
+            "date": "2023-07-31",
+            "publish_time_local": "23:52:36"
+        },
+        {
+            "path": "docs/BOC_CURRENCY_PRICE/AED/20230801.json",
+            "currency": "AED",
+            "date": "2023-08-01",
+            "publish_time_local": "23:56:15"
+        }
+    ],
+    "field_note": "All five official rate columns were present and retained."
+}
