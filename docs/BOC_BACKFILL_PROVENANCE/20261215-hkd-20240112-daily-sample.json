@@ -1,0 +1,15 @@
+{
+    "source": "https://www.boc.cn/sourcedb/whpjSearch/",
+    "scope": "Daily sample only, not the complete intraday archive",
+    "unit": "CNY per 100 foreign currency units",
+    "timezone": "Asia/Shanghai",
+    "method": "Official historical date and currency form; verified exact currency and publication date; selected the newest publication visible on the first results page.",
+    "records": [
+        {
+            "path": "docs/BOC_CURRENCY_PRICE/HKD/20240112.json",
+            "currency": "HKD",
+            "date": "2024-01-12",
+            "publish_time_local": "23:52:41"
+        }
+    ]
+}

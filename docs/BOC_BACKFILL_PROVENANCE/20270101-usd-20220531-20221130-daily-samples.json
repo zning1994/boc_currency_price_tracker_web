@@ -1,0 +1,47 @@
+{
+    "source": "https://www.boc.cn/sourcedb/whpjSearch/",
+    "retrieved_on": "2027-01-01",
+    "scope": "Daily samples only, not the complete intraday archive",
+    "unit": "CNY per 100 foreign currency units",
+    "timezone": "Asia/Shanghai",
+    "method": "Official historical date and currency form; verified exact currency and publication date after each normal slider verification; selected the newest publication visible on the first results page.",
+    "records": [
+        {
+            "path": "docs/BOC_CURRENCY_PRICE/USD/20220531.json",
+            "currency": "USD",
+            "date": "2022-05-31",
+            "publish_time_local": "23:29:04"
+        },
+        {
+            "path": "docs/BOC_CURRENCY_PRICE/USD/20220630.json",
+            "currency": "USD",
+            "date": "2022-06-30",
+            "publish_time_local": "23:27:08"
+        },
+        {
+            "path": "docs/BOC_CURRENCY_PRICE/USD/20220731.json",
+            "currency": "USD",
+            "date": "2022-07-31",
+            "publish_time_local": "10:30:00"
+        },
+        {
+            "path": "docs/BOC_CURRENCY_PRICE/USD/20220930.json",
+            "currency": "USD",
+            "date": "2022-09-30",
+            "publish_time_local": "23:28:41"
+        },
+        {
+            "path": "docs/BOC_CURRENCY_PRICE/USD/20221031.json",
+            "currency": "USD",
+            "date": "2022-10-31",
+            "publish_time_local": "23:27:39"
+        },
+        {
+            "path": "docs/BOC_CURRENCY_PRICE/USD/20221130.json",
+            "currency": "USD",
+            "date": "2022-11-30",
+            "publish_time_local": "23:30:18"
+        }
+    ],
+    "field_note": "All five official rate columns were present and retained."
+}
